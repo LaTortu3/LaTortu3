@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" fill="none">
+  <defs>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151e1a"/>
+      <stop offset="100%" stop-color="#0d1210"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Panel: Statistiques GitHub -->
+  <g transform="translate(2, 4)">
+    <polygon points="16,0 436,0 436,196 420,212 0,212 0,16" fill="url(#statsBg)" stroke="#34d399" stroke-opacity="0.38" stroke-width="1.3"/>
+    <text x="22" y="30" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">GITHUB // STATISTIQUES LIVE</text>
+    <text x="22" y="54" fill="#eef3f0" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">Activité @LaTortu3</text>
+    <line x1="22" y1="68" x2="414" y2="68" stroke="#e2ece6" stroke-opacity="0.1"/>
+
+    <!-- Row 1 -->
+    <text x="22" y="96" fill="#a2b1a8" font-family="ui-monospace, monospace" font-size="12.5">Dépôts GitHub (3 originaux · 1 fork)</text>
+    <text x="414" y="96" text-anchor="end" fill="#eef3f0" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="15" font-weight="700">4</text>
+
+    <!-- Row 2 -->
+    <text x="22" y="124" fill="#a2b1a8" font-family="ui-monospace, monospace" font-size="12.5">Étoiles reçues</text>
+    <text x="414" y="124" text-anchor="end" fill="#dcc08c" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="15" font-weight="700">1</text>
+
+    <!-- Row 3 -->
+    <text x="22" y="152" fill="#a2b1a8" font-family="ui-monospace, monospace" font-size="12.5">Communauté (Followers / Following)</text>
+    <text x="414" y="152" text-anchor="end" fill="#34d399" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="15" font-weight="700">3 / 4</text>
+
+    <!-- Row 4 -->
+    <text x="22" y="180" fill="#a2b1a8" font-family="ui-monospace, monospace" font-size="12.5">Membre GitHub depuis</text>
+    <text x="414" y="180" text-anchor="end" fill="#eef3f0" font-family="ui-monospace, monospace" font-size="13" font-weight="600">Juillet 2022</text>
+  </g>
+
+  <!-- Right Panel: Langages les plus utilisés -->
+  <g transform="translate(462, 4)">
+    <polygon points="16,0 436,0 436,196 420,212 0,212 0,16" fill="url(#statsBg)" stroke="#dcc08c" stroke-opacity="0.38" stroke-width="1.3"/>
+    <text x="22" y="30" fill="#dcc08c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">CODEBASE // RÉPARTITION</text>
+    <text x="22" y="54" fill="#eef3f0" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">Langages les plus utilisés</text>
+    <line x1="22" y1="68" x2="414" y2="68" stroke="#e2ece6" stroke-opacity="0.1"/>
+
+    <!-- Stacked Progress Bar (width = 392px) -->
+    <!-- Shell 84.6% (332px) | JS 12.9% (50px) | CSS 2.4% (9px) | HTML 0.1% (1px) -->
+    <rect x="22" y="84" width="392" height="12" fill="#ffffff" fill-opacity="0.06"/>
+    <rect x="22" y="84" width="330" height="12" fill="#34d399"/>
+    <rect x="353" y="84" width="49" height="12" fill="#dcc08c"/>
+    <rect x="403" y="84" width="9" height="12" fill="#6898d8"/>
+    <rect x="412" y="84" width="2" height="12" fill="#e58e73"/>
+
+    <!-- Legend Grid (2x2) -->
+    <!-- Shell -->
+    <g transform="translate(22, 122)">
+      <polygon points="5,0 10,5 5,10 0,5" fill="#34d399"/>
+      <text x="18" y="9" fill="#eef3f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Shell / Bash</text>
+      <text x="180" y="9" text-anchor="end" fill="#34d399" font-family="ui-monospace, monospace" font-size="12.5">84.6%</text>
+    </g>
+
+    <!-- JavaScript -->
+    <g transform="translate(226, 122)">
+      <polygon points="5,0 10,5 5,10 0,5" fill="#dcc08c"/>
+      <text x="18" y="9" fill="#eef3f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">JavaScript</text>
+      <text x="188" y="9" text-anchor="end" fill="#dcc08c" font-family="ui-monospace, monospace" font-size="12.5">12.9%</text>
+    </g>
+
+    <!-- CSS -->
+    <g transform="translate(22, 154)">
+      <polygon points="5,0 10,5 5,10 0,5" fill="#6898d8"/>
+      <text x="18" y="9" fill="#eef3f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">CSS3</text>
+      <text x="180" y="9" text-anchor="end" fill="#a2b1a8" font-family="ui-monospace, monospace" font-size="12.5">2.4%</text>
+    </g>
+
+    <!-- HTML -->
+    <g transform="translate(226, 154)">
+      <polygon points="5,0 10,5 5,10 0,5" fill="#e58e73"/>
+      <text x="18" y="9" fill="#eef3f0" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">HTML5</text>
+      <text x="188" y="9" text-anchor="end" fill="#a2b1a8" font-family="ui-monospace, monospace" font-size="12.5">0.1%</text>
+    </g>
+
+    <text x="22" y="190" fill="#6c7d73" font-family="ui-monospace, monospace" font-size="10.5">
+      Calculé sur tous les dépôts GitHub (publics + privés)
+    </text>
+  </g>
+</svg>

@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/github/followers/LaTortu3?label=Followers&style=for-the-badge&color=34d399&labelColor=0d1210" alt="GitHub Followers" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Qualit%C3%A9%20%26%20Pr%C3%A9cision-dcc08c?style=for-the-badge&labelColor=0d1210" alt="Qualité et Précision" />
-  <img src="https://img.shields.io/badge/Discord-LaTortu3-34d399?style=for-the-badge&logo=discord&logoColor=eef3f0&labelColor=0d1210" alt="Discord LaTortu3" />
+  <img src="https://img.shields.io/badge/Discord-latortu3__-34d399?style=for-the-badge&logo=discord&logoColor=eef3f0&labelColor=0d1210" alt="Discord latortu3_" />
 </p>
 
 ---
@@ -49,11 +49,10 @@ Passionné par le développement, les expériences **3D WebGL** et l'**automatis
 
 ---
 
-### 📈 Statistiques GitHub
+### 📈 Statistiques GitHub & Langages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LaTortu3&show_icons=true&bg_color=0d1210&title_color=34d399&icon_color=dcc08c&text_color=a2b1a8&border_color=24322b&count_private=true" alt="Statistiques GitHub de LaTortu3" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LaTortu3&layout=compact&bg_color=0d1210&title_color=34d399&text_color=a2b1a8&border_color=24322b" alt="Langages les plus utilisés par LaTortu3" height="175" />
+  <img src="./assets/github-stats.svg" alt="Statistiques GitHub et Langages les plus utilisés par LaTortu3" width="100%" />
 </p>
 
 ---
@@ -61,7 +60,7 @@ Passionné par le développement, les expériences **3D WebGL** et l'**automatis
 ### 📬 Me contacter
 
 - **GitHub :** [github.com/LaTortu3](https://github.com/LaTortu3)
-- **Discord :** `LaTortu3`
+- **Discord :** `latortu3_`
 
 <p align="center">
   <sub>Construit avec patience, rigueur et chanfreins · <b>LaTortu3</b></sub>

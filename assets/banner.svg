@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131c18"/>
+      <stop offset="55%" stop-color="#0d1210"/>
+      <stop offset="100%" stop-color="#151b17"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#e2ece6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#dcc08c" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="jadeGlow" cx="18%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="brassGlow" cx="84%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#dcc08c" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#dcc08c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Chamfered Frame -->
+  <polygon points="24,2 876,2 898,24 898,216 876,238 24,238 2,216 2,24" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <polygon points="24,2 876,2 898,24 898,216 876,238 24,238 2,216 2,24" fill="url(#jadeGlow)"/>
+  <polygon points="24,2 876,2 898,24 898,216 876,238 24,238 2,216 2,24" fill="url(#brassGlow)"/>
+
+  <!-- Inner precision hairline -->
+  <polygon points="30,10 870,10 890,30 890,210 870,230 30,230 10,210 10,30" fill="none" stroke="#e2ece6" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Top-right architectural coordinates -->
+  <text x="862" y="34" text-anchor="end" fill="#6c7d73" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">LATORTU3 // PROFILE 2026</text>
+
+  <!-- Left Sculpted Geometric Carapace Emblem -->
+  <g transform="translate(112, 120)">
+    <!-- Outer Octagon -->
+    <polygon points="-44,-66 44,-66 66,-44 66,44 44,66 -44,66 -66,44 -66,-44" fill="#111916" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.4"/>
+    <!-- Faceted Carapace -->
+    <polygon points="0,-50 44,-22 44,22 0,50 -44,22 -44,-22" fill="#17231e" stroke="#34d399" stroke-width="1.6"/>
+    <polygon points="0,-50 44,-22 0,-6 -44,-22" fill="#1d2d26" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.55" stroke-width="1"/>
+    <polygon points="0,-6 44,-22 44,22 0,50" fill="#121c18" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+    <polygon points="0,-6 -44,-22 -44,22 0,50" fill="#15211c" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Brass Core -->
+    <polygon points="0,-20 18,0 0,20 -18,0" fill="#dcc08c" fill-opacity="0.88" stroke="#eef3f0" stroke-width="1">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="3.6s" repeatCount="indefinite"/>
+    </polygon>
+    <!-- Corner ticks -->
+    <line x1="-66" y1="0" x2="-74" y2="0" stroke="#dcc08c" stroke-width="1.4"/>
+    <line x1="66" y1="0" x2="74" y2="0" stroke="#dcc08c" stroke-width="1.4"/>
+  </g>
+
+  <!-- Main Identity Copy -->
+  <g transform="translate(216, 0)">
+    <text x="0" y="64" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="2.4">FRENCH DEVELOPER  /  #VIBECODING  /  QUALITÉ &amp; PRÉCISION</text>
+
+    <text x="0" y="112" fill="#eef3f0" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">
+      Nicolas <tspan fill="#34d399">LaTortu3</tspan>
+    </text>
+
+    <text x="0" y="144" fill="#dcc08c" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="500">
+      « Rien ne sert de courir ; il faut partir à point. »
+    </text>
+
+    <!-- Chamfered Tech Tags -->
+    <g transform="translate(0, 168)">
+      <polygon points="7,0 144,0 144,21 137,28 0,28 0,7" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="72" y="18" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">React Three Fiber</text>
+
+      <g transform="translate(154, 0)">
+        <polygon points="7,0 154,0 154,21 147,28 0,28 0,7" fill="#dcc08c" fill-opacity="0.12" stroke="#dcc08c" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="77" y="18" text-anchor="middle" fill="#dcc08c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Unreal Engine × LUA</text>
+      </g>
+
+      <g transform="translate(318, 0)">
+        <polygon points="7,0 132,0 132,21 125,28 0,28 0,7" fill="#eef3f0" fill-opacity="0.05" stroke="#e2ece6" stroke-opacity="0.18" stroke-width="1"/>
+        <text x="66" y="18" text-anchor="middle" fill="#a2b1a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Proxmox &amp; Auto</text>
+      </g>
+
+      <g transform="translate(460, 0)">
+        <polygon points="7,0 116,0 116,21 109,28 0,28 0,7" fill="#eef3f0" fill-opacity="0.05" stroke="#e2ece6" stroke-opacity="0.18" stroke-width="1"/>
+        <text x="58" y="18" text-anchor="middle" fill="#a2b1a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python &amp; IA</text>
+      </g>
+    </g>
+  </g>
+</svg>

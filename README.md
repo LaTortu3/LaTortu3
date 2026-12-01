@@ -1,53 +1,68 @@
-# 👋 Salut ! Moi c'est Nicolas (alias LaTortu3)
-
 <p align="center">
-  <img src="https://vignette.wikia.nocookie.net/pokemon/images/1/1a/007Squirtle_XY_Anime.png/revision/latest?cb=20140916184433" width="150" alt="Logo Tortue">
+  <img src="./assets/banner.svg" alt="Nicolas — LaTortu3 | French Developer #VibeCoding" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/LaTortu3">
-    <img src="https://img.shields.io/github/followers/LaTortu3?label=Follow&style=social" alt="GitHub Followers">
+    <img src="https://img.shields.io/github/followers/LaTortu3?label=Followers&style=for-the-badge&color=34d399&labelColor=0d1210" alt="GitHub Followers" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Qualité%20&%20Précision-green?style=flat-square" alt="Focus">
+  <img src="https://img.shields.io/badge/Focus-Qualit%C3%A9%20%26%20Pr%C3%A9cision-dcc08c?style=for-the-badge&labelColor=0d1210" alt="Qualité et Précision" />
+  <img src="https://img.shields.io/badge/Discord-LaTortu3-34d399?style=for-the-badge&logo=discord&logoColor=eef3f0&labelColor=0d1210" alt="Discord LaTortu3" />
 </p>
 
 ---
 
 ### 🐢 À propos de moi
-Passionné par le développement et l'automatisation, j'aime construire des solutions robustes sans brûler les étapes. Mon approche ? **"Rien ne sert de courir ; il faut partir à point."**
 
-- 🔭 **Projet actuel :** Développement de jeux Unreal Engine x LUA, Site React
-- 🌱 **Apprentissage :** Perfectionnement en architecture logicielle et IA
-- 👯 **Collaboration :** Ouvert aux projets Open Source et aux outils d'automatisation
-- 💬 **Ask me about :** Python, l'optimisation de workflow, ou pourquoi la tortue finit toujours par gagner !
+Passionné par le développement, les expériences **3D WebGL** et l'**automatisation système**, j'aime construire des solutions robustes, lisibles et soignées sans brûler les étapes.
 
----
-
-### 🛠 Mon Stack Technologique
-
-| Catégorie | Outils & Langages |
-| :--- | :--- |
-| **Langages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **Outils** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) |
+- 🔭 **Projets actuels :** Portfolio 3D **React Three Fiber** (design à chanfreins + notation développeur), développement de jeux **Unreal Engine × LUA**
+- 🌱 **En perfectionnement :** Architecture logicielle, intégration IA et workflows automatisés
+- 👯 **Collaboration :** Ouvert aux projets Open Source, aux expériences interactives 3D et aux outils d'automatisation
+- 💬 **Ask me about :** React Three Fiber, Python, Proxmox/Docker, l'optimisation de workflow — ou pourquoi la tortue finit toujours par gagner !
 
 ---
 
-### 📈 Mes Statistiques GitHub
+### 📊 Évaluation Transparente (Code · Imagination · Développeur)
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LaTortu3&show_icons=true&theme=tokyonight&count_private=true" alt="Stats de LaTortu3" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LaTortu3&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" />
+  <img src="./assets/evaluation-card.svg" alt="Évaluation Développeur LaTortu3 — Radar et Scores" width="100%" />
+</p>
+
+---
+
+### 🛠 Arsenal Technologique
+
+<p align="center">
+  <img src="./assets/stack-matrix.svg" alt="Stack Technologique de LaTortu3" width="100%" />
+</p>
+
+---
+
+### 🧩 Projets Phares
+
+| Projet | Stack | Description |
+| :--- | :--- | :--- |
+| **[`Portfolio`](https://github.com/LaTortu3/Portfolio)** | `React 19` · `React Three Fiber` · `Three.js` · `CSS` | Portfolio 3D interactif à cartes chanfreinées (45°), synchronisation GitHub en direct et labo d'évaluation Code / Imagination / Développeur. |
+| **[`Proxmox`](https://github.com/LaTortu3/Proxmox)** | `Shell` · `Proxmox VE` · `DevOps` | Scripts d'automatisation Proxmox VE Helper-Scripts pour déployer rapidement conteneurs, VMs et services auto-hébergés. |
+| **[`scraping-apis-for-devs`](https://github.com/LaTortu3/scraping-apis-for-devs)** | `JavaScript` · `APIs` · `Automation` | Collection d'APIs et d'outils de scraping pour automatiser l'extraction de données. |
+
+---
+
+### 📈 Statistiques GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LaTortu3&show_icons=true&bg_color=0d1210&title_color=34d399&icon_color=dcc08c&text_color=a2b1a8&border_color=24322b&count_private=true" alt="Statistiques GitHub de LaTortu3" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LaTortu3&layout=compact&bg_color=0d1210&title_color=34d399&text_color=a2b1a8&border_color=24322b" alt="Langages les plus utilisés par LaTortu3" height="175" />
 </p>
 
 ---
 
 ### 📬 Me contacter
-* **LinkedIn:** https://linkedin.com/in/ton-nom
-* **Portfolio:** https://ton-site.com
-* **Discord:** `LaTortu3`
 
----
+- **GitHub :** [github.com/LaTortu3](https://github.com/LaTortu3)
+- **Discord :** `LaTortu3`
+
 <p align="center">
-  <i>Dernière mise à jour : Avril 2026 🚀</i>
+  <sub>Construit avec patience, rigueur et chanfreins · <b>LaTortu3</b></sub>
 </p>

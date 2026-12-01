@@ -16,7 +16,7 @@
 
 Passionné par le développement, les expériences **3D WebGL** et l'**automatisation système**, j'aime construire des solutions robustes, lisibles et soignées sans brûler les étapes.
 
-- 🔭 **Projets actuels :** Portfolio 3D **React Three Fiber** (design à chanfreins + notation développeur), développement de jeux **Unreal Engine × LUA**
+- 🔭 **Projets actuels :** Portfolio 3D **React Three Fiber** (titres 3D animés + notation développeur), développement de jeux **Unreal Engine × LUA**
 - 🌱 **En perfectionnement :** Architecture logicielle, intégration IA et workflows automatisés
 - 👯 **Collaboration :** Ouvert aux projets Open Source, aux expériences interactives 3D et aux outils d'automatisation
 - 💬 **Ask me about :** React Three Fiber, Python, Proxmox/Docker, l'optimisation de workflow — ou pourquoi la tortue finit toujours par gagner !
@@ -43,7 +43,7 @@ Passionné par le développement, les expériences **3D WebGL** et l'**automatis
 
 | Projet | Stack | Description |
 | :--- | :--- | :--- |
-| **[`Portfolio`](https://github.com/LaTortu3/Portfolio)** | `React 19` · `React Three Fiber` · `Three.js` · `CSS` | Portfolio 3D interactif à cartes chanfreinées (45°), synchronisation GitHub en direct et labo d'évaluation Code / Imagination / Développeur. |
+| **[`Portfolio`](https://github.com/LaTortu3/Portfolio)** | `React 19` · `React Three Fiber` · `Three.js` · `CSS` | Portfolio 3D interactif avec animations temps réel, synchronisation GitHub en direct et labo d'évaluation Code / Imagination / Développeur. |
 | **[`Proxmox`](https://github.com/LaTortu3/Proxmox)** | `Shell` · `Proxmox VE` · `DevOps` | Scripts d'automatisation Proxmox VE Helper-Scripts pour déployer rapidement conteneurs, VMs et services auto-hébergés. |
 | **[`scraping-apis-for-devs`](https://github.com/LaTortu3/scraping-apis-for-devs)** | `JavaScript` · `APIs` · `Automation` | Collection d'APIs et d'outils de scraping pour automatiser l'extraction de données. |
 
@@ -63,5 +63,5 @@ Passionné par le développement, les expériences **3D WebGL** et l'**automatis
 - **Discord :** `latortu3_`
 
 <p align="center">
-  <sub>Construit avec patience, rigueur et chanfreins · <b>LaTortu3</b></sub>
+  <sub>Construit avec patience, rigueur et précision · <b>LaTortu3</b></sub>
 </p>
